@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\Egyetem\\SZOP\\Ebay 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9AFD82F-C5D8-47AE-BCFA-958D972F8A4C}|Ebay 2\\Ebay 2.csproj|d:\\programming\\egyetem\\szop\\ebay 2\\ebay 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9AFD82F-C5D8-47AE-BCFA-958D972F8A4C}|Ebay 2\\Ebay 2.csproj|solutionrelative:ebay 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\Egyetem\\SZOP\\Ebay 2\\Ebay 2\\Program.cs",
+              "RelativeDocumentMoniker": "Ebay 2\\Program.cs",
+              "ToolTip": "D:\\Programming\\Egyetem\\SZOP\\Ebay 2\\Ebay 2\\Program.cs",
+              "RelativeToolTip": "Ebay 2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:43:21.445Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
